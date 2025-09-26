@@ -1,6 +1,6 @@
 # Carbon Credit Ledger API
 
-A REST API built with Node.js and Express for managing carbon credit records with immutable event logging. This system prevents double-selling by maintaining a complete audit trail of all credit operations.
+A REST API built with Node.js and Express with Supabase Postgres DB for managing carbon credit records with immutable event logging. This system prevents double-selling by maintaining a complete audit trail of all credit operations.
 
 ## API Endpoints
 
